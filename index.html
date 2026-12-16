@@ -215,13 +215,13 @@ button:active{
 </div>
 
 <div class="info">
-剩餘號碼：<span id="remain">40</span>
+剩餘號碼：<span id="remain">37</span>
 </div>
 
 <button
 class="drawBtn"
 onclick="drawNumber()">
-🎁 抽獎
+🎁 點擊抽選座位
 </button>
 
 <br>
@@ -256,12 +256,12 @@ function init(){
     pool = [];
     historyList = [];
 
-    for(let i=1;i<=40;i++){
+    for(let i=1;i<=37;i++){
         pool.push(i);
     }
 
     document.getElementById('result').innerHTML='?';
-    document.getElementById('remain').innerHTML='40';
+    document.getElementById('remain').innerHTML='37';
     document.getElementById('history').innerHTML='';
 }
 
@@ -320,7 +320,7 @@ function renderHistory(){
 function resetLottery(){
 
     const confirmStep1 = confirm(
-        "⚠️ 確定要重新開始抽獎嗎？"
+        "⚠️ 確定要重新開始抽位嗎？"
     );
 
     if(!confirmStep1){
@@ -338,7 +338,7 @@ function resetLottery(){
     init();
 
     setTimeout(()=>{
-        alert("✅ 抽獎已重新開始");
+        alert("✅ 抽位已重新開始");
     },100);
 }
 
